@@ -1,0 +1,193 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Arial", sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #fff;
+  color: #333;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ff4d30;
+}
+
+.logo span {
+  color: #333;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.btn {
+  padding: 10px 20px;
+  background: #ff4d30;
+  border: none;
+  border-radius: 25px;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #e63b20;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+}
+
+.hero-text {
+  max-width: 50%;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+}
+
+.hero-text span {
+  color: #ff4d30;
+}
+
+.hero-text p {
+  margin: 20px 0;
+}
+
+.hero-img img {
+  width: 400px;
+}
+
+/* About Section */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px;
+  background: #f9f9f9;
+}
+
+.about-text {
+  max-width: 50%;
+}
+
+.about-text h2 {
+  font-size: 28px;
+}
+
+.about-text span {
+  color: #ff4d30;
+}
+
+.about-text p {
+  margin: 15px 0;
+}
+
+.about-img img {
+  width: 300px;
+}
+
+/* Restaurants */
+.restaurants {
+  padding: 60px;
+  text-align: center;
+}
+
+.restaurants h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+}
+
+.restaurants span {
+  color: #ff4d30;
+}
+
+.restaurant-list {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.card {
+  width: 250px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  padding: 15px;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* App Section */
+.app {
+  padding: 60px;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+.app span {
+  color: #f12a07;
+}
+
+.app img {
+  margin-top: 20px;
+  width: 350px;
+}
+
+/* Subscribe */
+.subscribe {
+  padding: 60px;
+  text-align: center;
+}
+
+.subscribe form {
+  margin-top: 20px;
+}
+
+.subscribe input {
+  padding: 10px 15px;
+  width: 300px;
+  border: 1px solid #f6450a;
+  border-radius: 25px;
+  outline: none;
+}
+
+.subscribe button {
+  margin-left: 10px;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #222;
+  color: #fff;
+}
